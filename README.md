@@ -1,45 +1,71 @@
 # Tanmay Malik
 
-**Android & full-stack developer · Founder of The NOX Projects · Alberta, Canada**
+**Android and full stack developer · Founder of The NOX Projects · Alberta, Canada**
 
-## Drive through my portfolio
+I design and build Android apps, web platforms and online stores. My work combines product design with application development, from the first screen to the services behind it.
 
-**[PLAY THE NOX PORTFOLIO →](https://itanmaymalik.github.io/ITanmayMalik/)**
+I founded [The NOX Projects](https://thenoxprojects.com/), bringing together a design studio, a collaboration platform and an independent clothing label. Alongside these ventures, I work on personal safety and fitness applications.
 
-Explore a 3D world with six project pavilions. Drive with **WASD or the arrow keys**, drag to look around, and press **Enter** near a project to explore it. Touch controls and a project menu are available too.
+[LinkedIn](https://www.linkedin.com/in/tanmaymalik/) · [Portfolio](https://www.noxstdio.com/portfolio) · [Contact](https://thenoxprojects.com/contact/)
 
-| Destination | Explore |
-| --- | --- |
-| The NOX Projects | My Alberta company and its ventures |
-| NOX Studio | Brand identities, websites and custom software |
-| NOX Archive | A shared workspace for projects on Android and web |
-| NOX Afterhours | Independent Calgary streetwear and limited drops |
-| Olive Branch | Personal safety planning and trusted contacts |
-| Tan’s Fitness App | Adaptive home workouts for Android |
+## Selected projects
 
-[LinkedIn](https://www.linkedin.com/in/tanmaymalik/) · [Design portfolio](https://www.noxstdio.com/portfolio) · [Contact](https://thenoxprojects.com/contact/)
+### NOX Archive
 
-## Project activity
+A shared workspace for individuals and teams on Android and the web. Documents, task boards, calendars and messaging keep project work in one place.
 
-**Recent pushes** · [TheNOXProjects](https://github.com/ITanmayMalik/TheNOXProjects/commits/main/) · 28 Dec 2026  /  [NOXStudio](https://github.com/ITanmayMalik/NOXStudio/commits/main/) · 28 Dec 2026
+**Technologies** · Kotlin, Jetpack Compose, JavaScript, Firebase
 
-<details>
-<summary>Contribution calendar</summary>
+[Explore the product](https://noxarchive.ca/overview/) · [View the code](https://github.com/ITanmayMalik/NOXArchive)
 
-**2,186 contributions** across **77 active days** in the last 26 complete weeks.
+### Olive Branch
 
-28 Jun 2026 – 26 Dec 2026
+A personal safety platform with safety planning, trusted contacts, private messaging and location sharing. Available across Android, Wear OS and the web.
 
-```
-Sun  ░ ░ · · · · · · · · · · · · ░ · ░ · ▒ ░ ░ ▓ ░ · ▓ ▒
-Mon  · · · · · · · · · · · · · ░ · ░ ░ ░ ░ ▒ ░ ░ ░ ░ ▒ ░
-Tue  · · · · · · · · · · · · · · · ░ ░ ░ ▒ ▓ ▒ ▓ ▒ · ░ ░
-Wed  ░ · · · · · · · · · · · · · · · ░ ░ ▒ ▒ ░ ░ ░ · █ ░
-Thu  ░ · · · · · · · · · · · ░ ░ ░ ░ ░ · ░ · ░ ░ ░ ░ █ ░
-Fri  · · · · · · · · · · · · · ░ · ░ ░ ░ ░ ░ ▒ · · ▒ ░ ░
-Sat  · · · · · · · · · · · · · ░ · ░ ░ ░ · ░ ▒ ░ ░ ▒ ░ ░
+**Technologies** · Kotlin, Jetpack Compose, TypeScript, React, Firebase
 
-     Less  · ░ ▒ ▓ █  More
-```
+[Take the guided tour](https://yourolivebranch.ca/tour/) · [View the code](https://github.com/ITanmayMalik/OliveBranch)
 
-</details>
+### NOX Studio
+
+My design and software studio for businesses. Services include brand identities, websites, mobile apps and custom software. The portfolio includes interactive website previews.
+
+**Technologies** · TypeScript, React, Node.js
+
+[Browse the portfolio](https://www.noxstdio.com/portfolio) · [View the code](https://github.com/ITanmayMalik/NOXStudio)
+
+### NOX Afterhours
+
+An independent Calgary streetwear and activewear label. I built the shopping experience around limited releases, with waitlists, restock alerts, checkout and order history.
+
+**Technologies** · TypeScript, React, Firebase
+
+[Visit the store](https://www.noxafterhours.com/) · [View the code](https://github.com/ITanmayMalik/NOXAfterhours)
+
+### Tan's Fitness App
+
+An Android home workout companion for women in perimenopause and postmenopause. Animated demonstrations, progress tracking and guidance in English and Hinglish support a personalized weekly training plan.
+
+**Technologies** · Kotlin, Jetpack Compose, Room
+
+[Explore the project](https://github.com/ITanmayMalik/TansFitnessApp)
+
+### The NOX Projects
+
+The company website introduces the three NOX ventures and connects visitors with the right product or team.
+
+**Technologies** · HTML, CSS, JavaScript
+
+[Visit the company](https://thenoxprojects.com/) · [View the code](https://github.com/ITanmayMalik/TheNOXProjects)
+
+## What I work with
+
+**Android** · Kotlin, Jetpack Compose, Room, Wear OS
+**Web** · TypeScript, JavaScript, React, HTML, CSS
+**Backend and delivery** · Node.js, Firebase, Git, GitHub Actions
+
+## Work with me
+
+For Android and full stack development opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/tanmaymalik/).
+
+For branding, websites, mobile apps or custom software, [tell NOX Studio about your project](https://www.noxstdio.com/contact).
