@@ -12,51 +12,39 @@ I founded [The NOX Projects](https://thenoxprojects.com/), bringing together a d
 
 ### The NOX Projects
 
-The company I founded brings together three ventures in design, software and clothing.
+My company for design, software and independent fashion. [Website](https://thenoxprojects.com/) · [Source](https://github.com/ITanmayMalik/TheNOXProjects)
 
-[Company website](https://thenoxprojects.com/) · [Source](https://github.com/ITanmayMalik/TheNOXProjects)
+#### NOX Studio
 
-#### NOX Studio · Design and software services
+Branding, websites, mobile apps and custom software for businesses.
 
-My design and software studio for businesses. Services include brand identities, websites, mobile apps and custom software. The portfolio includes interactive website previews.
+TypeScript · React · Node.js | [Portfolio](https://www.noxstdio.com/portfolio) · [Source](https://github.com/ITanmayMalik/NOXStudio)
 
-**Technologies** · TypeScript, React, Node.js
+#### NOX Archive
 
-[Browse the portfolio](https://www.noxstdio.com/portfolio) · [View the code](https://github.com/ITanmayMalik/NOXStudio)
+Shared documents, task boards and team chat across Android and web.
 
-#### NOX Archive · Project collaboration platform
+Kotlin · Compose · JavaScript · Firebase | [Website](https://noxarchive.ca/) · [Source](https://github.com/ITanmayMalik/NOXArchive)
 
-A shared workspace for individuals and teams on Android and the web. Documents, task boards, calendars and messaging keep project work in one place.
+#### NOX Afterhours
 
-**Technologies** · Kotlin, Jetpack Compose, JavaScript, Firebase
+Streetwear storefront with limited drops, checkout and order tracking.
 
-[Explore the product](https://noxarchive.ca/overview/) · [View the code](https://github.com/ITanmayMalik/NOXArchive)
-
-#### NOX Afterhours · Streetwear and ecommerce
-
-An independent Calgary streetwear and activewear label. I built the shopping experience around limited releases, with waitlists, restock alerts, checkout and order history.
-
-**Technologies** · TypeScript, React, Firebase
-
-[Visit the store](https://www.noxafterhours.com/) · [View the code](https://github.com/ITanmayMalik/NOXAfterhours)
+TypeScript · React · Firebase | [Website](https://www.noxafterhours.com/) · [Source](https://github.com/ITanmayMalik/NOXAfterhours)
 
 ### Independent applications
 
-#### Olive Branch · Personal safety platform
+#### Olive Branch
 
-A personal safety platform with safety planning, trusted contacts, private messaging and location sharing. Available across Android, Wear OS and the web.
+Safety planning, trusted contacts and private messaging on mobile and web.
 
-**Technologies** · Kotlin, Jetpack Compose, TypeScript, React, Firebase
+Kotlin · Compose · TypeScript · Firebase | [Website](https://yourolivebranch.ca/) · [Source](https://github.com/ITanmayMalik/OliveBranch)
 
-[Take the guided tour](https://yourolivebranch.ca/tour/) · [View the code](https://github.com/ITanmayMalik/OliveBranch)
+#### Tan's Fitness App
 
-#### Tan's Fitness App · Adaptive home training
+Personalized home workouts with animated coaching in English and Hinglish.
 
-An Android home workout companion for women in perimenopause and postmenopause. Animated demonstrations, progress tracking and guidance in English and Hinglish support a personalized weekly training plan.
-
-**Technologies** · Kotlin, Jetpack Compose, Room
-
-[Explore the project](https://github.com/ITanmayMalik/TansFitnessApp)
+Kotlin · Compose · Room | [Source](https://github.com/ITanmayMalik/TansFitnessApp)
 
 ## What I work with
 
