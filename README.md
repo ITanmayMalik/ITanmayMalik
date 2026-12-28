@@ -40,12 +40,6 @@ A personal safety platform for people experiencing domestic violence, with exper
 
 Kotlin · Compose · TypeScript · Firebase | [Website](https://yourolivebranch.ca/) · [Source](https://github.com/ITanmayMalik/OliveBranch)
 
-#### Tan's Fitness App
-
-An Android fitness companion designed for women in perimenopause and postmenopause. It combines home strength training, walking, mobility and recovery with animated exercise demonstrations and guidance in English and Hinglish. Weekly plans take available time, equipment and movement preferences into account, while workout feedback helps adjust future sessions. Progress tracking includes completed workouts, steps, badges and optional GPS routes, with personal records stored on the device.
-
-Kotlin · Compose · Room | [Source](https://github.com/ITanmayMalik/TansFitnessApp)
-
 ## Skills and capabilities
 
 I build company websites, customer portals, team workspaces, online stores, mobile apps and custom business tools.
