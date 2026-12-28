@@ -8,25 +8,15 @@ I founded [The NOX Projects](https://thenoxprojects.com/), bringing together a d
 
 [LinkedIn](https://www.linkedin.com/in/tanmaymalik/) · [Portfolio](https://www.noxstdio.com/portfolio) · [Contact](https://thenoxprojects.com/contact/)
 
-## Selected projects
+## Selected work
 
-### NOX Archive
+### The NOX Projects
 
-A shared workspace for individuals and teams on Android and the web. Documents, task boards, calendars and messaging keep project work in one place.
+The company I founded brings together three ventures in design, software and clothing.
 
-**Technologies** · Kotlin, Jetpack Compose, JavaScript, Firebase
+[Company website](https://thenoxprojects.com/) · [Source](https://github.com/ITanmayMalik/TheNOXProjects)
 
-[Explore the product](https://noxarchive.ca/overview/) · [View the code](https://github.com/ITanmayMalik/NOXArchive)
-
-### Olive Branch
-
-A personal safety platform with safety planning, trusted contacts, private messaging and location sharing. Available across Android, Wear OS and the web.
-
-**Technologies** · Kotlin, Jetpack Compose, TypeScript, React, Firebase
-
-[Take the guided tour](https://yourolivebranch.ca/tour/) · [View the code](https://github.com/ITanmayMalik/OliveBranch)
-
-### NOX Studio
+#### NOX Studio · Design and software services
 
 My design and software studio for businesses. Services include brand identities, websites, mobile apps and custom software. The portfolio includes interactive website previews.
 
@@ -34,7 +24,15 @@ My design and software studio for businesses. Services include brand identities,
 
 [Browse the portfolio](https://www.noxstdio.com/portfolio) · [View the code](https://github.com/ITanmayMalik/NOXStudio)
 
-### NOX Afterhours
+#### NOX Archive · Project collaboration platform
+
+A shared workspace for individuals and teams on Android and the web. Documents, task boards, calendars and messaging keep project work in one place.
+
+**Technologies** · Kotlin, Jetpack Compose, JavaScript, Firebase
+
+[Explore the product](https://noxarchive.ca/overview/) · [View the code](https://github.com/ITanmayMalik/NOXArchive)
+
+#### NOX Afterhours · Streetwear and ecommerce
 
 An independent Calgary streetwear and activewear label. I built the shopping experience around limited releases, with waitlists, restock alerts, checkout and order history.
 
@@ -42,21 +40,23 @@ An independent Calgary streetwear and activewear label. I built the shopping exp
 
 [Visit the store](https://www.noxafterhours.com/) · [View the code](https://github.com/ITanmayMalik/NOXAfterhours)
 
-### Tan's Fitness App
+### Independent applications
+
+#### Olive Branch · Personal safety platform
+
+A personal safety platform with safety planning, trusted contacts, private messaging and location sharing. Available across Android, Wear OS and the web.
+
+**Technologies** · Kotlin, Jetpack Compose, TypeScript, React, Firebase
+
+[Take the guided tour](https://yourolivebranch.ca/tour/) · [View the code](https://github.com/ITanmayMalik/OliveBranch)
+
+#### Tan's Fitness App · Adaptive home training
 
 An Android home workout companion for women in perimenopause and postmenopause. Animated demonstrations, progress tracking and guidance in English and Hinglish support a personalized weekly training plan.
 
 **Technologies** · Kotlin, Jetpack Compose, Room
 
 [Explore the project](https://github.com/ITanmayMalik/TansFitnessApp)
-
-### The NOX Projects
-
-The company website introduces the three NOX ventures and connects visitors with the right product or team.
-
-**Technologies** · HTML, CSS, JavaScript
-
-[Visit the company](https://thenoxprojects.com/) · [View the code](https://github.com/ITanmayMalik/TheNOXProjects)
 
 ## What I work with
 
