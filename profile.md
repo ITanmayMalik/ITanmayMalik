@@ -1,23 +1,30 @@
 # Tanmay Malik
 
-**Android & full-stack developer** · Alberta, Canada · Founder of [The NOX Projects](https://thenoxprojects.com/)
+**Android & full-stack developer · Founder of The NOX Projects · Alberta, Canada**
 
-I build Android apps, web platforms and online storefronts with Kotlin, Jetpack Compose, TypeScript, React and Firebase.
+## Drive through my portfolio
+
+**[PLAY THE NOX PORTFOLIO →](https://itanmaymalik.github.io/ITanmayMalik/)**
+
+Explore a 3D world with six project pavilions. Drive with **WASD or the arrow keys**, drag to look around, and press **Enter** near a project to explore it. Touch controls and a project menu are available too.
+
+| Destination | Explore |
+| --- | --- |
+| The NOX Projects | My Alberta company and its ventures |
+| NOX Studio | Brand identities, websites and custom software |
+| NOX Archive | A shared workspace for projects on Android and web |
+| NOX Afterhours | Independent Calgary streetwear and limited drops |
+| Olive Branch | Personal safety planning and trusted contacts |
+| Tan’s Fitness App | Adaptive home workouts for Android |
 
 [LinkedIn](https://www.linkedin.com/in/tanmaymalik/) · [Design portfolio](https://www.noxstdio.com/portfolio) · [Contact](https://thenoxprojects.com/contact/)
-
-## NOX Radio · The midnight broadcast
-
-<!-- game -->
-
----
 
 ## Project activity
 
 <!-- updates -->
 
 <details>
-<summary><strong>Open the contribution calendar</strong></summary>
+<summary>Contribution calendar</summary>
 
 <!-- calendar -->
 
