@@ -32,9 +32,7 @@ The online home of my independent Calgary streetwear and activewear label. I bui
 
 TypeScript · React · Firebase | [Website](https://www.noxafterhours.com/) · [Source](https://github.com/ITanmayMalik/NOXAfterhours)
 
-### Independent applications
-
-#### Olive Branch
+### Olive Branch
 
 A personal safety platform for people experiencing domestic violence, with experiences across Android, Wear OS and the web. Users can create safety plans, keep documents and notes, message trusted contacts and share their location. The private workspace sits behind an everyday cover interface, with protected entry and Quick Exit controls. My contributions span the interface, calling experience and accessibility across these features.
 
