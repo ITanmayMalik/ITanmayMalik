@@ -1,8 +1,8 @@
 # Tanmay Malik
 
-**Android and full stack developer · Founder of The NOX Projects · Alberta, Canada**
+**Full stack developer · Founder of The NOX Projects · Alberta, Canada**
 
-I design and build Android apps, web platforms and online stores. My work combines product design with application development, from the first screen to the services behind it.
+I build complete digital products, from interface design and frontend development to backend services, databases and deployment. My work spans websites, web platforms, mobile apps, online stores and custom business software.
 
 I founded [The NOX Projects](https://thenoxprojects.com/), bringing together a design studio, a collaboration platform and an independent clothing label. Alongside these ventures, I work on personal safety and fitness applications.
 
@@ -60,12 +60,14 @@ The company website introduces the three NOX ventures and connects visitors with
 
 ## What I work with
 
-**Android** · Kotlin, Jetpack Compose, Room, Wear OS
-**Web** · TypeScript, JavaScript, React, HTML, CSS
-**Backend and delivery** · Node.js, Firebase, Git, GitHub Actions
+- **Frontend** · TypeScript, JavaScript, React, HTML, CSS
+- **Backend and data** · Node.js, Firebase, Firestore, Room
+- **Mobile and wearables** · Kotlin, Jetpack Compose, Android, Wear OS
+- **Delivery** · Git, GitHub Actions, automated builds and hosting
+- **Design** · User interfaces, brand identities and interactive prototypes
 
 ## Work with me
 
-For Android and full stack development opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/tanmaymalik/).
+For full stack development, frontend, backend and mobile opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/tanmaymalik/).
 
 For branding, websites, mobile apps or custom software, [tell NOX Studio about your project](https://www.noxstdio.com/contact).
