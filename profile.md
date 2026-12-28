@@ -8,10 +8,6 @@ I build Android apps, web platforms and online storefronts with Kotlin, Jetpack 
 
 ## NOX Radio · The midnight broadcast
 
-Six stations are on the air. Three carry tonight’s broadcast. **Can you find the frequency?**
-
-Read the clues, then tap a station name to tune in. Each matching station gives you one digit. Put the digits in clue order and choose a frequency below. A perfect run takes just three station visits.
-
 <!-- game -->
 
 ---

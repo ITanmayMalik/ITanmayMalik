@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [broadcast.mjs, generate.mjs, query.graphql, profile.md, .github/workflows/ink.yml]
+    paths: [broadcast.mjs, broadcast.test.mjs, generate.mjs, query.graphql, profile.md, .github/workflows/ink.yml]
 permissions:
   contents: write
 concurrency:
@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: Verify radio puzzles
+        run: node broadcast.test.mjs
       - name: Generate Markdown from GitHub activity
         run: node generate.mjs
         env:

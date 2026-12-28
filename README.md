@@ -8,104 +8,265 @@ I build Android apps, web platforms and online storefronts with Kotlin, Jetpack 
 
 ## NOX Radio · The midnight broadcast
 
-Six stations are on the air. Three carry tonight’s broadcast. **Can you find the frequency?**
+~~~
+                                           o
+                                         .'
+           ____________________        .'
+          /  _________________  \     .'
+  _______/__/_________________\__\__./___________
+ /_______________________________________________\
+|                                                 |
+|   .:::::::::.    +---------------------------+  |
+|  :::::::::::::   | N O X   R A D I O   /  FM |  |
+| ::.:::::::::.::  | 88   92   96   100   108  |  |
+| :::.:::::::.:::  | |....|^...|....|....|..   |  |
+| ::.:::::::::.::  +---------------------------+  |
+|  :::::::::::::     ___     [ _ _ . _ ]   ___    |
+|   ':::::::::'     ( / )                 ( \ )   |
+|                    ---    [ SCAN  >> ]   ---    |
+|   TM  /  06        VOL                  TUNE    |
+|_________________________________________________|
+    |___|                                   |___|
 
-Read the clues, then tap a station name to tune in. Each matching station gives you one digit. Put the digits in clue order and choose a frequency below. A perfect run takes just three station visits.
+  NIGHT SHIFT    /    2026-12-27    /    06 CH
+~~~
 
-### 01 / Pick up the clues
+**Mission** · Find the midnight broadcast in three station visits. Read the clues, open a channel and collect its signal digit. Keep the digits in clue order to tune the radio.
 
-1. Find the team that can design a logo and build a website to match.
-2. Find the home of all three NOX ventures.
-3. Find the coach that guides home workouts in English and Hinglish.
+### 01 / Decode the transmission
 
-### 02 / Tune in
+**A** · Find the team that can design a logo and build a website to match.
+
+**B** · Find the home of all three NOX ventures.
+
+**C** · Find the coach that guides home workouts in English and Hinglish.
+
+### 02 / Scan the stations
 
 <details>
-<summary><strong>The NOX Projects</strong></summary>
+<summary><strong>CH 01  /  The NOX Projects  —  City lights</strong></summary>
+
+~~~
++--------------------------------------------+
++          /\            |   SIGNAL  /  HQ   +
++     _   /::\    _      |      ## ## ##     +
++    |#|  |[]|  _|#|     |            ##     +
++   _|#|__|[]|_|#|#|     |      ## ## ##     +
++  |#|#|##|[]|#|#|#|     |      ##           +
++  |_|_|__|__|_|_|_|     |      ## ## ##     +
++  ~~~~ CITY GRID ~~~~   |   DIGIT  [ 2 ]    +
++--------------------------------------------+
+~~~
 
 The company I founded in Alberta brings together NOX Studio, NOX Archive and NOX Afterhours. Its website introduces each venture and connects visitors with the right team.
 
-**Signal digit** `5` · [Meet the company](https://thenoxprojects.com/) · [Source](https://github.com/ITanmayMalik/TheNOXProjects)
+[Meet the company](https://thenoxprojects.com/) · [Source](https://github.com/ITanmayMalik/TheNOXProjects)
 
 </details>
 
 <details>
-<summary><strong>NOX Studio</strong></summary>
+<summary><strong>CH 02  /  NOX Studio  —  Design desk</strong></summary>
+
+~~~
++============================================+
++  .----------------.    |   SIGNAL  /  UX   +
++  | o o o  STUDIO  |    |      ## ## ##     +
++  |----------------|    |      ##    ##     +
++  |  /\   []    \  |    |      ## ## ##     +
++  | /__\  ==     \>|    |            ##     +
++  '-------++-------'    |      ## ## ##     +
++        __||__          |   DIGIT  [ 9 ]    +
++============================================+
+~~~
 
 My design and software studio creates brand identities, websites, mobile apps and custom tools for businesses. The portfolio includes interactive previews.
 
-**Signal digit** `2` · [Browse the portfolio](https://www.noxstdio.com/portfolio) · [Source](https://github.com/ITanmayMalik/NOXStudio)
+[Browse the portfolio](https://www.noxstdio.com/portfolio) · [Source](https://github.com/ITanmayMalik/NOXStudio)
 
 </details>
 
 <details>
-<summary><strong>NOX Archive</strong></summary>
+<summary><strong>CH 03  /  NOX Archive  —  The stacks</strong></summary>
+
+~~~
+[--------------------------------------------[
+[    ___     _____       |   SIGNAL  /  DB   [
+[   /__/|   /____/|      |      ## ## ##     [
+[  | A ||  | NOX ||      |      ##    ##     [
+[  | R ||  |-----||      |      ## ## ##     [
+[  | C ||  |  o  ||      |      ##    ##     [
+[  |___|/  |_____|/      |      ## ## ##     [
+[  =================     |   DIGIT  [ 8 ]    [
+[--------------------------------------------[
+~~~
 
 A workspace for individuals and teams on Android and the web. Keep documents, task boards, calendars and conversations together, from the first idea to the end of a sprint.
 
-**Signal digit** `6` · [Tour the workspace](https://noxarchive.ca/overview/) · [Source](https://github.com/ITanmayMalik/NOXArchive)
+[Tour the workspace](https://noxarchive.ca/overview/) · [Source](https://github.com/ITanmayMalik/NOXArchive)
 
 </details>
 
 <details>
-<summary><strong>NOX Afterhours</strong></summary>
+<summary><strong>CH 04  /  NOX Afterhours  —  Night drop</strong></summary>
+
+~~~
+//////////////////////////////////////////////
+/      __/\__            |   SIGNAL  /  AH   /
+/     /  __  \           |      ## ## ##     /
+/    /__/  \__\          |            ##     /
+/   /   NOX.   \         |      ## ## ##     /
+/  /__/|    |\__\        |            ##     /
+/      | [_]|            |      ## ## ##     /
+/      |____|            |   DIGIT  [ 3 ]    /
+//////////////////////////////////////////////
+~~~
 
 My independent Calgary streetwear and activewear label releases limited collections. Shoppers can follow upcoming drops, join a waitlist and get restock alerts.
 
-**Signal digit** `1` · [Visit the label](https://www.noxafterhours.com/) · [Source](https://github.com/ITanmayMalik/NOXAfterhours)
+[Visit the label](https://www.noxafterhours.com/) · [Source](https://github.com/ITanmayMalik/NOXAfterhours)
 
 </details>
 
 <details>
-<summary><strong>Olive Branch</strong></summary>
+<summary><strong>CH 05  /  Olive Branch  —  Olive grove</strong></summary>
+
+~~~
+*............................................*
+*             __         |   SIGNAL  /  OB   *
+*       __   /_/         |      ## ## ##     *
+*      /_/  /            |      ##           *
+*          /  __         |      ## ## ##     *
+*     ___ /  /_/         |            ##     *
+*     \__\--/            |      ## ## ##     *
+*       /                |   DIGIT  [ 5 ]    *
+*............................................*
+~~~
 
 A personal safety app for people experiencing domestic violence. It brings together safety planning, trusted contacts and private messaging across Android, Wear OS and the web.
 
-**Signal digit** `4` · [Take the guided tour](https://yourolivebranch.ca/tour/) · [Source](https://github.com/ITanmayMalik/OliveBranch)
+[Take the guided tour](https://yourolivebranch.ca/tour/) · [Source](https://github.com/ITanmayMalik/OliveBranch)
 
 </details>
 
 <details>
-<summary><strong>Tan’s Fitness App</strong></summary>
+<summary><strong>CH 06  /  Tan’s Fitness App  —  Pulse check</strong></summary>
+
+~~~
+|============================================|
+|         /\             |   SIGNAL  /  FIT  |
+|    ____/  \__/\___     |      ## ## ##     |
+|            \/          |            ##     |
+|    _ _        _ _      |         ##        |
+|   | | |======| | |     |         ##        |
+|   |_|_|      |_|_|     |         ##        |
+|                        |   DIGIT  [ 7 ]    |
+|============================================|
+~~~
 
 An Android workout coach for women in perimenopause and postmenopause. Animated demonstrations and guidance in English and Hinglish accompany a weekly plan tailored to your time, equipment and movement preferences.
 
-**Signal digit** `7` · [Explore the app](https://github.com/ITanmayMalik/TansFitnessApp#readme) · [Source](https://github.com/ITanmayMalik/TansFitnessApp)
+[Explore the app](https://github.com/ITanmayMalik/TansFitnessApp#readme) · [Source](https://github.com/ITanmayMalik/TansFitnessApp)
 
 </details>
 
-### 03 / Choose your frequency
+### 03 / Lock the frequency
 
-For example, 4, 2 and 7 would give you **42.7 FM**.
-
-<details>
-<summary><strong>27.5 FM</strong></summary>
-
-**Static.** Your first digit is right. Check the order of the last two clues.
-
-</details>
+Dial `A B . C` using your three digits. Open a preset to check your signal. A bonus tape is hidden inside the winning preset.
 
 <details>
-<summary><strong>25.7 FM</strong></summary>
+<summary><strong>[A]   92.3 FM</strong></summary>
 
-**You’re live!** The midnight broadcast is on the air.
+~~~
+  ~:..:/~/.:~:...:~/~:..:/~/.:~:...:
+     STATIC   //   2 OF 3 LOCKED
+  .:/~:..:/~/.:~:...:~/~:..:/~/.:~:
+~~~
 
-NOX Studio → The NOX Projects → Tan’s Fitness App
-
-**Three visits** · Perfect reception
-
-**Four to six visits** · Signal found
+Recheck clue C, then try another preset.
 
 </details>
 
 <details>
-<summary><strong>52.7 FM</strong></summary>
+<summary><strong>[B]   92.7 FM</strong></summary>
 
-**Static.** Your last digit is right. Check the order of the first two clues.
+~~~
++---------------------------------------+
+|    * * *     O N   A I R     * * *    |
+|  ~~_/\_/\___   92.7 FM   ___/\_/\_~~  |
+|       SIGNAL  [##########]  100%      |
++---------------------------------------+
+~~~
+
+**Broadcast unlocked.** NOX Studio → The NOX Projects → Tan’s Fitness App
+
+**3 visits** · Perfect reception
+
+**4–6 visits** · Signal found
+
+<details>
+<summary><strong>Bonus track / Find the hidden station</strong></summary>
+
+Add the three digits from the stations outside your route. Choose the matching cassette.
+
+<details>
+<summary><strong>Tape 17</strong></summary>
+
+Tape hiss. Check the three unused stations again.
 
 </details>
 
-A new puzzle airs every Sunday.
+<details>
+<summary><strong>Tape 16</strong></summary>
+
+~~~
+ .----------------------------.
+ |  SIDE B     NIGHT OPERATOR |
+ |    (O)==============(O)    |
+ |_____/________________\_____|
+~~~
+
+**All six stations collected.** [Explore the NOX portfolio](https://www.noxstdio.com/portfolio).
+
+</details>
+
+<details>
+<summary><strong>Tape 15</strong></summary>
+
+Tape hiss. Check the three unused stations again.
+
+</details>
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>[C]   97.2 FM</strong></summary>
+
+~~~
+  ~:..:/~/.:~:...:~/~:..:/~/.:~:...:
+     STATIC   //   1 OF 3 LOCKED
+  .:/~:..:/~/.:~:...:~/~:..:/~/.:~:
+~~~
+
+Recheck clues B and C, then try another preset.
+
+</details>
+
+<details>
+<summary><strong>[D]   98.7 FM</strong></summary>
+
+~~~
+  ~:..:/~/.:~:...:~/~:..:/~/.:~:...:
+     STATIC   //   2 OF 3 LOCKED
+  .:/~:..:/~/.:~:...:~/~:..:/~/.:~:
+~~~
+
+Recheck clue B, then try another preset.
+
+</details>
+
+A new transmission arrives every Sunday.
 
 ---
 
