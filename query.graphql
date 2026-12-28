@@ -1,0 +1,6 @@
+query {user(login:"ITanmayMalik"){name contributionsCollection {contributionCalendar {totalContributions weeks { contributionDays {date contributionCount contributionLevel weekday}}}}}
+projects:repository(owner:"ITanmayMalik",name:"TheNOXProjects"){name pushedAt stargazerCount primaryLanguage{name}}
+studio:repository(owner:"ITanmayMalik",name:"NOXStudio"){name pushedAt stargazerCount primaryLanguage{name}}
+archive:repository(owner:"ITanmayMalik",name:"NOXArchive"){name pushedAt stargazerCount primaryLanguage{name}}
+afterhours:repository(owner:"ITanmayMalik",name:"NOXAfterhours"){name pushedAt stargazerCount primaryLanguage{name}}
+}
