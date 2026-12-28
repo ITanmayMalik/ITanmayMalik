@@ -16,27 +16,39 @@ const cal=data.user.contributionsCollection.contributionCalendar
 const days=cal.weeks.flatMap(w=>w.contributionDays)
 assert(days.length>=365 && days.reduce((s,d)=>s+d.contributionCount,0)===cal.totalContributions)
 const date = d => new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
-const updates = ['projects','studio','archive','afterhours'].map(k => data[k])
-  .sort((a,b)=>b.pushedAt.localeCompare(a.pushedAt)).slice(0,2)
-  .map(p=>'['+p.name+'](https://github.com/ITanmayMalik/'+p.name+'/commits/main/) · '+date(p.pushedAt))
 const weeks = cal.weeks.slice(0,-1).filter(w=>w.contributionDays.length===7).slice(-26)
 assert.equal(weeks.length,26)
 const windowDays = weeks.flatMap(w=>w.contributionDays)
 const sum = windowDays.reduce((s,d)=>s+d.contributionCount,0)
 const levels = ['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE']
-const rows = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map((label,i)=>{
-  const cells = weeks.map(w=>{
+
+const totals=weeks.map(w=>w.contributionDays.reduce((s,d)=>s+d.contributionCount,0))
+const peak=Math.max(1,...totals)
+const heights=totals.map(n=>n ? Math.max(1, Math.round(7*n/peak)) : 0)
+const ridge=Array.from({length:7},(_,i)=>{
+  const line=heights.map(n=>n<7-i?'  ':n===7-i?'/\\':i<4?'..':'::').join('')
+  return '     '+line
+})
+const rows=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map((label,i)=>{
+  const cells=weeks.map(w=>{
     const day=w.contributionDays[i], level=levels.indexOf(day.contributionLevel)
     assert(level>=0 && day.weekday===i)
-    return '·░▒▓█'[level]
+    return '.:oO#'[level]
   })
   return label+'  '+cells.join(' ')
 })
-const fence=String.fromCharCode(96).repeat(3)
-const chart=['**'+sum.toLocaleString('en-US')+' contributions** across **'+windowDays.filter(d=>d.contributionCount).length+' active days** in the last 26 complete weeks.',
-  '',date(windowDays[0].date)+' – '+date(windowDays.at(-1).date),'',fence,...rows,'','     Less  · ░ ▒ ▓ █  More',fence].join('\n')
-const readme=fs.readFileSync('profile.md','utf8').replaceAll('\r\n','\n')
-  .replace('<!-- updates -->','**Recent pushes** · '+updates.join('  /  '))
-  .replace('<!-- calendar -->',chart)
-assert(!/<img|<svg|!\[|\.png|\.svg|<!--/i.test(readme))
+const chart=[
+  '**'+sum.toLocaleString('en-US')+' contributions** on **'+windowDays.filter(d=>d.contributionCount).length+' active days** across 26 complete weeks.',
+  '',date(windowDays[0].date)+' to '+date(windowDays.at(-1).date),'',
+  '~~~','     Weekly volume'+(' '.repeat(22))+'Peak: '+peak,...ridge,
+  '     '+'-'.repeat(52),...rows,'','     Less  . : o O #  More','~~~'
+].map(s=>s.trimEnd()).join('\n')
+let readme=fs.readFileSync('profile.md','utf8').replaceAll('\r\n','\n').replace('{{calendar}}',chart)
+for(const key of ['projects','studio','archive','afterhours']){
+  const p=data[key]
+  assert(/^[a-zA-Z0-9-]+$/.test(p.name) && Date.parse(p.pushedAt))
+  readme=readme.replace('{{'+key+'}}','['+date(p.pushedAt)+'](https://github.com/ITanmayMalik/'+p.name+')')
+}
+assert(!/<\w|!\[|\.png|\.svg|\{\{/i.test(readme))
+for(const block of readme.split('~~~').filter((_,i)=>i%2)) assert(/^[\x20-\x7e\n]*$/.test(block))
 fs.writeFileSync('README.md',readme)
