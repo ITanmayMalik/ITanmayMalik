@@ -2,9 +2,7 @@
 
 **Full stack developer · Founder of The NOX Projects · Alberta, Canada**
 
-I build complete digital products, from interface design and frontend development to backend services, databases and deployment. My work spans websites, web platforms, mobile apps, online stores and custom business software.
-
-I founded [The NOX Projects](https://thenoxprojects.com/), bringing together a design studio, a collaboration platform and an independent clothing label. Alongside these ventures, I work on personal safety and fitness applications.
+I build websites, web platforms, mobile apps and online stores for companies, from interface design to backend services and deployment. Through [The NOX Projects](https://thenoxprojects.com/) and NOX Studio, I also create brand identities and custom business software.
 
 [LinkedIn](https://www.linkedin.com/in/tanmaymalik/) · [Portfolio](https://www.noxstdio.com/portfolio) · [Contact](https://thenoxprojects.com/contact/)
 
@@ -46,16 +44,12 @@ Personalized home workouts with animated coaching in English and Hinglish.
 
 Kotlin · Compose · Room | [Source](https://github.com/ITanmayMalik/TansFitnessApp)
 
-## What I work with
+## Skills
 
-- **Frontend** · TypeScript, JavaScript, React, HTML, CSS
-- **Backend and data** · Node.js, Firebase, Firestore, Room
-- **Mobile and wearables** · Kotlin, Jetpack Compose, Android, Wear OS
-- **Delivery** · Git, GitHub Actions, automated builds and hosting
-- **Design** · User interfaces, brand identities and interactive prototypes
+- **Web and backend** · React, TypeScript, Node.js, Firebase, Firestore
+- **Mobile** · Kotlin, Jetpack Compose, Room, Wear OS
+- **Design and delivery** · UI design, branding, GitHub Actions, hosting
 
 ## Work with me
 
-For full stack development, frontend, backend and mobile opportunities, [connect with me on LinkedIn](https://www.linkedin.com/in/tanmaymalik/).
-
-For branding, websites, mobile apps or custom software, [tell NOX Studio about your project](https://www.noxstdio.com/contact).
+[Connect on LinkedIn](https://www.linkedin.com/in/tanmaymalik/) for development opportunities, or [contact NOX Studio](https://www.noxstdio.com/contact) to discuss a website, app, online store or custom software project.
