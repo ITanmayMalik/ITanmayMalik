@@ -46,11 +46,21 @@ An Android fitness companion designed for women in perimenopause and postmenopau
 
 Kotlin · Compose · Room | [Source](https://github.com/ITanmayMalik/TansFitnessApp)
 
-## Skills
+## Skills and capabilities
 
-- **Web and backend** · React, TypeScript, Node.js, Firebase, Firestore
-- **Mobile** · Kotlin, Jetpack Compose, Room, Wear OS
-- **Design and delivery** · UI design, branding, GitHub Actions, hosting
+I build company websites, customer portals, team workspaces, online stores, mobile apps and custom business tools.
+
+| Area | What I build | Technologies |
+| --- | --- | --- |
+| Frontend | Responsive websites, dashboards and interactive interfaces | React, TypeScript, JavaScript, HTML, CSS |
+| Backend and APIs | Application services, API integrations, email and serverless workflows | Node.js, Express, Firebase Cloud Functions |
+| Data and synchronization | Cloud data models, local storage and synchronization across devices | Firestore, Room, Firebase Storage |
+| Accounts and access | Sign in, user roles, access rules and protected workspaces | Firebase Authentication, Firestore and Storage rules |
+| Ecommerce | Product catalogs, carts, checkout, shipping, order history and customer alerts | React, TypeScript, Node.js, Firebase |
+| Mobile and wearables | Native Android apps, watch companions and connected mobile experiences | Kotlin, Jetpack Compose, Wear OS |
+| Design and accessibility | Brand identities, interface design, interactive prototypes and adaptable layouts | UI design, responsive design, Compose UI |
+| Testing | Unit, integration, browser and mobile interface tests | Vitest, Playwright, JUnit, Compose UI testing |
+| Delivery and maintenance | Automated checks, builds, releases, hosting and dependency updates | Git, GitHub Actions, Vite, Firebase, Hostinger |
 
 ## Work with me
 
