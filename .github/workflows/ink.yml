@@ -1,34 +1,31 @@
-name: Refresh Seal Ink
+name: Refresh profile
 on:
   schedule:
     - cron: '23 */6 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [generate.mjs, query.graphql, .github/workflows/ink.yml]
+    paths: [generate.mjs, query.graphql, profile.md, .github/workflows/ink.yml]
 permissions:
   contents: write
 concurrency:
-  group: ink-live
-  cancel-in-progress: false
+  group: refresh-profile
+  cancel-in-progress: true
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Render public GitHub activity and project cards
-        run: node generate.mjs "$RUNNER_TEMP/ink"
+      - name: Generate Markdown from GitHub activity
+        run: node generate.mjs
         env:
           GH_TOKEN: ${{ github.token }}
-      - name: Publish only changed vectors
+      - name: Publish changed text
         run: |
-          git fetch origin ink-live
-          git switch --detach FETCH_HEAD
-          cp "$RUNNER_TEMP"/ink/*.svg ink/
-          git add -- ink/*.svg
+          git add README.md
           if git diff --cached --quiet; then exit 0; fi
           git config user.name ITanmayMalik
           git config user.email tanmaymalik.ml@gmail.com
-          git commit -m "Refresh Seal Ink from GitHub activity"
-          git push origin HEAD:refs/heads/ink-live
+          git commit -m "Refresh profile activity"
+          git push origin HEAD:main
