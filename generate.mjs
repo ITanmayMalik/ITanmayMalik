@@ -1,3 +1,4 @@
+import { broadcast } from './broadcast.mjs'
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 async function fetchData() {
@@ -36,6 +37,7 @@ const fence=String.fromCharCode(96).repeat(3)
 const chart=['**'+sum.toLocaleString('en-US')+' contributions** across **'+windowDays.filter(d=>d.contributionCount).length+' active days** in the last 26 complete weeks.',
   '',date(windowDays[0].date)+' – '+date(windowDays.at(-1).date),'',fence,...rows,'','     Less  · ░ ▒ ▓ █  More',fence].join('\n')
 const readme=fs.readFileSync('profile.md','utf8').replaceAll('\r\n','\n')
+  .replace('<!-- game -->',broadcast(cal.weeks.at(-1).contributionDays[0].date))
   .replace('<!-- updates -->','**Recent pushes** · '+updates.join('  /  '))
   .replace('<!-- calendar -->',chart)
 assert(!/<img|<svg|!\[|\.png|\.svg|<!--/i.test(readme))

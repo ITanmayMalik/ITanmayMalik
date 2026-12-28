@@ -1,48 +1,120 @@
 # Tanmay Malik
 
-**Android & full-stack developer · Founder of [The NOX Projects](https://thenoxprojects.com/) · Alberta, Canada**
+**Android & full-stack developer** · Alberta, Canada · Founder of [The NOX Projects](https://thenoxprojects.com/)
 
-[LinkedIn](https://www.linkedin.com/in/tanmaymalik/) · [Portfolio](https://www.noxstdio.com/portfolio) · [Get in touch](https://thenoxprojects.com/contact/)
+I build Android apps, web platforms and online storefronts with Kotlin, Jetpack Compose, TypeScript, React and Firebase.
 
-I build apps that people use across phones, watches and the web. Two problems I’ve worked on lately are keeping an exit button reachable at 200% text size and reconciling edits when two devices disagree about where a task belongs.
+[LinkedIn](https://www.linkedin.com/in/tanmaymalik/) · [Design portfolio](https://www.noxstdio.com/portfolio) · [Contact](https://thenoxprojects.com/contact/)
 
-**Android** · Kotlin, Jetpack Compose, Room, Wear OS
-**Web & backend** · TypeScript, React, Node.js, Firebase
+## NOX Radio · The midnight broadcast
 
-## The NOX Projects
+Six stations are on the air. Three carry tonight’s broadcast. **Can you find the frequency?**
 
-| Venture | What I built | Source |
-| --- | --- | --- |
-| [The NOX Projects](https://thenoxprojects.com/) | The home of my Alberta company and its three ventures. | [Company site](https://github.com/ITanmayMalik/TheNOXProjects) |
-| [NOX Studio](https://www.noxstdio.com/portfolio) | A design studio portfolio with interactive site previews and custom quote requests. | [Portfolio](https://github.com/ITanmayMalik/NOXStudio) |
-| [NOX Archive](https://noxarchive.ca/overview/) | A shared workspace for documents, sprint boards and team chat on Android and web. | [Workspace](https://github.com/ITanmayMalik/NOXArchive) |
-| [NOX Afterhours](https://www.noxafterhours.com/) | A storefront for my Calgary streetwear label, from drop alerts to checkout and order history. | [Storefront](https://github.com/ITanmayMalik/NOXAfterhours) |
+Read the clues, then tap a station name to tune in. Each matching station gives you one digit. Put the digits in clue order and choose a frequency below. A perfect run takes just three station visits.
+
+### 01 / Pick up the clues
+
+1. Find the team that can design a logo and build a website to match.
+2. Find the home of all three NOX ventures.
+3. Find the coach that guides home workouts in English and Hinglish.
+
+### 02 / Tune in
+
+<details>
+<summary><strong>The NOX Projects</strong></summary>
+
+The company I founded in Alberta brings together NOX Studio, NOX Archive and NOX Afterhours. Its website introduces each venture and connects visitors with the right team.
+
+**Signal digit** `5` · [Meet the company](https://thenoxprojects.com/) · [Source](https://github.com/ITanmayMalik/TheNOXProjects)
+
+</details>
+
+<details>
+<summary><strong>NOX Studio</strong></summary>
+
+My design and software studio creates brand identities, websites, mobile apps and custom tools for businesses. The portfolio includes interactive previews.
+
+**Signal digit** `2` · [Browse the portfolio](https://www.noxstdio.com/portfolio) · [Source](https://github.com/ITanmayMalik/NOXStudio)
+
+</details>
+
+<details>
+<summary><strong>NOX Archive</strong></summary>
+
+A workspace for individuals and teams on Android and the web. Keep documents, task boards, calendars and conversations together, from the first idea to the end of a sprint.
+
+**Signal digit** `6` · [Tour the workspace](https://noxarchive.ca/overview/) · [Source](https://github.com/ITanmayMalik/NOXArchive)
+
+</details>
+
+<details>
+<summary><strong>NOX Afterhours</strong></summary>
+
+My independent Calgary streetwear and activewear label releases limited collections. Shoppers can follow upcoming drops, join a waitlist and get restock alerts.
+
+**Signal digit** `1` · [Visit the label](https://www.noxafterhours.com/) · [Source](https://github.com/ITanmayMalik/NOXAfterhours)
+
+</details>
+
+<details>
+<summary><strong>Olive Branch</strong></summary>
+
+A personal safety app for people experiencing domestic violence. It brings together safety planning, trusted contacts and private messaging across Android, Wear OS and the web.
+
+**Signal digit** `4` · [Take the guided tour](https://yourolivebranch.ca/tour/) · [Source](https://github.com/ITanmayMalik/OliveBranch)
+
+</details>
+
+<details>
+<summary><strong>Tan’s Fitness App</strong></summary>
+
+An Android workout coach for women in perimenopause and postmenopause. Animated demonstrations and guidance in English and Hinglish accompany a weekly plan tailored to your time, equipment and movement preferences.
+
+**Signal digit** `7` · [Explore the app](https://github.com/ITanmayMalik/TansFitnessApp#readme) · [Source](https://github.com/ITanmayMalik/TansFitnessApp)
+
+</details>
+
+### 03 / Choose your frequency
+
+For example, 4, 2 and 7 would give you **42.7 FM**.
+
+<details>
+<summary><strong>27.5 FM</strong></summary>
+
+**Static.** Your first digit is right. Check the order of the last two clues.
+
+</details>
+
+<details>
+<summary><strong>25.7 FM</strong></summary>
+
+**You’re live!** The midnight broadcast is on the air.
+
+NOX Studio → The NOX Projects → Tan’s Fitness App
+
+**Three visits** · Perfect reception
+
+**Four to six visits** · Signal found
+
+</details>
+
+<details>
+<summary><strong>52.7 FM</strong></summary>
+
+**Static.** Your last digit is right. Check the order of the first two clues.
+
+</details>
+
+A new puzzle airs every Sunday.
+
+---
+
+## Project activity
 
 **Recent pushes** · [TheNOXProjects](https://github.com/ITanmayMalik/TheNOXProjects/commits/main/) · 28 Dec 2026  /  [NOXStudio](https://github.com/ITanmayMalik/NOXStudio/commits/main/) · 28 Dec 2026
 
-## Android apps
-
-### [Olive Branch](https://github.com/ITanmayMalik/OliveBranch) · Personal safety
-
-Olive Branch helps people experiencing domestic violence make a safety plan and stay connected with trusted contacts. I worked on the private workspace, calling experience and **Quick Exit**, which returns someone to an everyday cover screen.
-
-I wanted Quick Exit to remain within reach even when a call takes over the screen. I wrote Compose tests for incoming, active and minimized calls, including checks that someone using **200% text size** can still decline or end a call.
-
-[Take the guided tour](https://yourolivebranch.ca/tour/) · [Read the accessibility tests](https://github.com/ITanmayMalik/OliveBranch/blob/main/app/src/test/java/com/olive/app/ui/users/shared/messaging/CallQuickExitUiTest.kt)
-
-### [Tan’s Fitness App](https://github.com/ITanmayMalik/TansFitnessApp) · Adaptive training
-
-I built a home workout coach for women in perimenopause and postmenopause, with animated demonstrations and guidance in English and Hinglish. The planner adapts to available time, equipment and movement limits. If a restriction rules out an exercise, the planner can shorten the session.
-
-[Explore the planning engine](https://github.com/ITanmayMalik/TansFitnessApp/tree/main/app/src/main/java/com/alderrhythm/app/engine) · [Read the workout tests](https://github.com/ITanmayMalik/TansFitnessApp/blob/main/app/src/test/java/com/alderrhythm/app/engine/WorkoutPreferencesTest.kt)
-## Engineering notes
-
-### Where does a task go when its sprint disappears?
-
-In **NOX Archive**, you can assign a task to a sprint on your phone while a teammate deletes that sprint on the web. I built a three-way merge that compares your edits, the last synced version and the latest server copy. After merging, it checks each task against the remaining sprints. If a sprint disappeared, its tasks return to the backlog.
-
-[Read the merge logic](https://github.com/ITanmayMalik/NOXArchive/blob/main/app/src/main/kotlin/com/tldr/workspace/core/sync/WorkspaceMerge.kt) · [See the sync tests](https://github.com/ITanmayMalik/NOXArchive/blob/main/app/src/androidTest/kotlin/com/tldr/workspace/core/sync/FirebaseWorkspaceSyncTest.kt)
-## Contribution activity
+<details>
+<summary><strong>Open the contribution calendar</strong></summary>
 
 **2,186 contributions** across **77 active days** in the last 26 complete weeks.
 
@@ -60,4 +132,4 @@ Sat  · · · · · · · · · · · · · ░ · ░ ░ ░ · ░ ▒ ░ �
      Less  · ░ ▒ ▓ █  More
 ```
 
-[View my GitHub activity](https://github.com/ITanmayMalik?tab=overview) · [Contact NOX Studio](https://www.noxstdio.com/contact)
+</details>
